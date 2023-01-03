@@ -1,5 +1,7 @@
 At this wiki you will read about how the various systems has been implemented and how you can change/add/remove things to your liking.
 
 * [**Various simple customisations**](https://github.com/bugdorderoms/pokefirered/wiki/Various-simple-modifications)
-* [**The rtc system**](https://github.com/bugdorderoms/pokefirered)
-* [**The dns system**](https://github.com/bugdorderoms/pokefirered)
+* [**Real Time Clock**](https://github.com/bugdorderoms/pokefirered)
+* [**Day and Night**](https://github.com/bugdorderoms/pokefirered)
+* [**The new system of register items**](https://github.com/bugdorderoms/pokefirered)
+* [**The ride pager system**](https://github.com/bugdorderoms/pokefirered)
