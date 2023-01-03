@@ -6,7 +6,6 @@ It blocks the gain of Exp in battle based on the number of badges you has obtain
 In the file _src/battle_script_commands.h_ you will see for a table called `sExpBlockLevels` like that:
 
 > 
-
 static const u8 sExpBlockLevels[] =
 {
     16, //badge 1
