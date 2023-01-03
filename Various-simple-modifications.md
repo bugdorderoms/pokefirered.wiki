@@ -8,6 +8,7 @@ In the file _src/battle_script_commands.h_ you will see for a table called `sExp
 `
 {
     16, //badge 1
+
     20, //badge 2
     25, //badge 3
     30, //badge 4
