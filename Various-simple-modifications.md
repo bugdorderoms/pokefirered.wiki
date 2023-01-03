@@ -7,15 +7,25 @@ In the file _src/battle_script_commands.h_ you will see for a table like that:
 
 `
 static const u8 sExpBlockLevels[] =
+
 {
+
     16, //badge 1
+
     20, //badge 2
+
     25, //badge 3
+
     30, //badge 4
+
     35, //badge 5
+
     40, //badge 6
+
     45, //badge 7
+
     50, //badge 8
+
 };
 `
  
