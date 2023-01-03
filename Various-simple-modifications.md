@@ -1,7 +1,7 @@
 The midifications has been added a file in _include/constants/_ called _inserts.h_ with various things that can be edited while a simple line change just define it to `TRUE` or `FALSE` to keep the changes on compiling or not, see below a complete list of the things and a description of how change it in order of the file.
 
-* **Exp. Block based on badge count**: It blocks the gain of Exp in battle based on the number of badges you has obtained. Ex: Before defeat brock you can only level up to the max level of **16**, up to Brock but before Mist your max level is **20**. 
-# **How i change the max level of each badge?**:
+# **Exp. Block based on badge count**: It blocks the gain of Exp in battle based on the number of badges you has obtained. Ex: Before defeat brock you can only level up to the max level of **16**, up to Brock but before Mist your max level is **20**. 
+* **How i change the max level of each badge?**:
 In the file _src/battle_script_commands.h_ you will see for a table like that:
 `static const u8 sExpBlockLevels[] =
 {
