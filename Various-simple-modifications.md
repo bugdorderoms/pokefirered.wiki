@@ -15,7 +15,7 @@ In the file _src/battle_script_commands.h_ you will see for a table called `sExp
 Each number on this table is the max level of each gym **16** to Brock, **20** to Mist, **25** to Lt. Surge, etc.
 
 # **Overworld poison survival**
-While in the overworld Pokemons that are with status poison don't die for it and survives with **1 **HP.
+While in the overworld Pokemons that are with status poison don't die for it and survives with **1 ** HP.
 
 # **Sleep, Paralyse, Burn and Confusion update**
 It updates the effects of these status conditions to the latest gens. Sleep counter will change from **2-5** to **1-3** turns, paralyse speed drop will change from **75%** to **50%**, Burn sttack drop will change from **1/8** to **1/16** and confusion self-damage chance will change from **50%** to **33%**
