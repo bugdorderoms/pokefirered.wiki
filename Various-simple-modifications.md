@@ -5,9 +5,8 @@ It blocks the gain of Exp in battle based on the number of badges you has obtain
 * **How i change the max level of each badge?**:
 In the file _src/battle_script_commands.h_ you will see for a table called `sExpBlockLevels` like that:
 
-`
-
-static const u8 sExpBlockLevels[] =
+> static const u8 sExpBlockLevels[] =
+{
     16, //badge 1
     20, //badge 2
     25, //badge 3
@@ -16,6 +15,6 @@ static const u8 sExpBlockLevels[] =
     40, //badge 6
     45, //badge 7
     50, //badge 8
-`
- 
+};
+
 Each number on this table is the max level of each gym **16** to Brock, **20** to Mist, **25** to Lt. Surge, etc.
