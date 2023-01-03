@@ -13,5 +13,4 @@ In the file _src/battle_script_commands.h_ you will see for a table called `sExp
 >     40, //badge 6
 >     45, //badge 7
 >     50, //badge 8
-
 Each number on this table is the max level of each gym **16** to Brock, **20** to Mist, **25** to Lt. Surge, etc.
