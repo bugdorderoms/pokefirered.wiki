@@ -15,6 +15,6 @@ The Rtc stores the current infos in his struct `struct RtcStruct` located in the
 
 You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` to check directly if it's currently day or night, it returns `TRUE` if it's night or `FALSE` if not.
 
-* **Rtc based events:**
+# **Rtc based events**
 
 I edited the Rtc code to allows it to execute some functions you want based on various periods changes, specifically based on per month, per day, per hour and per minutes. To add any function based on it go to _src/rtc_events.c_ and just add a call to you function in `DoPerMonthBasedEvents`, `DoPerDayBasedEvents`, `DoPerHourBasedEvents` or `DoPerMinuteBasedEvents` respectivelly.
