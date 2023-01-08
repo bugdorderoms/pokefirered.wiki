@@ -5,7 +5,7 @@ The Rtc stores the current infos in his struct called `struct RtcStruct` located
 
 > u16 year; The current year of your dispositive
 
-u8 bytefill; Unused, but it's still here to have no risk of bug
+> u8 bytefill; Unused, but it's still here to have no risk of bug
 u8 month; The current month of your dispositive
 u8 day; The current day of your dispositive
 u8 bytefill2; Unused, but it's still here to have no risk of bug
