@@ -2,5 +2,5 @@ Wellcome to this wiki, you will read bellow about how the various systems has be
 
 * [**Real Time Clock**](https://github.com/bugdorderoms/pokefirered/wiki/Real-time-clock)
 * [**Day and Night**](https://github.com/bugdorderoms/pokefirered)
-* [**The new system of register items**](https://github.com/bugdorderoms/pokefirered)
-* [**The ride pager system**](https://github.com/bugdorderoms/pokefirered)
+* [**Register items**](https://github.com/bugdorderoms/pokefirered)
+* [**Ride pager**](https://github.com/bugdorderoms/pokefirered)
