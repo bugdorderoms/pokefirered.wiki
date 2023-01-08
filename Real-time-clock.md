@@ -12,4 +12,4 @@ The Rtc stores the current infos in his struct `struct RtcStruct` located in the
 > `u8 minute;` The current minute of your dispositive                                                                                                               
 > `u8 second;` The current seconds of your dispositive                                                                                                                  
 
-You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` that returns `TRUE` if it's night or `FALSE` if not useful to check directly if it's currently day or night
+You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` to check directly if it's currently day or night it returns `TRUE` if it's night or `FALSE` if not.
