@@ -25,3 +25,5 @@ The palettes that are affected or not by the system is divided in two parts, whi
 ### **Unaffected sprites**
 
 ## **Color filtering**
+
+# **Day and night encounters**
