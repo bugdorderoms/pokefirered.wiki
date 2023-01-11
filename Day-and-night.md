@@ -12,15 +12,17 @@ Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminate
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
 > `u16 lightColour;` The color that is used when iluminated (RGB)                                                                                                                                                                                                                                
 
-## **Unaffected maps**
+## **Dns Exceptions**
+
+### **Unaffected maps**
 
 `sDNSMapExceptions` has defined all maps that are not affected by the Dns, like indoors. Change this if you want.
 
-## **Unaffected palettes**
+### **Unaffected palettes**
 
 The palettes that are affected or not by the system is divided in two parts, while in the Overworld(`sOWPalExceptions`) and in Battle(`sCombatPalExceptions`), palettes of the Background(0-15) and of the Sprites(16-31). Defining it as `DNS_PAL_EXCEPTION` it will be not affected and defining as `DNS_PAL_ACTIVE` it will be, it's used to fix Ui's like text boxes.
 
-## **Unaffected sprites**
+### **Unaffected sprites**
 
 
 
