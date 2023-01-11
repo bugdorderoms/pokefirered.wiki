@@ -18,9 +18,7 @@ Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminate
 
 ## **Unaffected palettes**
 
-The palettes that are affected or not by the system is divided in two parts, while in the Overworld(`sOWPalExceptions`) and in Battle(`sCombatPalExceptions`), palettes of the Background(0-15) and of the Sprites(16-31). Defining it as `DNS_PAL_EXCEPTION` to be not affected or `DNS_PAL_ACTIVE` to be, it's used to fix Ui's like text boxes.
-
-You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` to check directly if it's currently day or night, it returns `TRUE` if it's night or `FALSE` if not.
+The palettes that are affected or not by the system is divided in two parts, while in the Overworld(`sOWPalExceptions`) and in Battle(`sCombatPalExceptions`), palettes of the Background(0-15) and of the Sprites(16-31). Defining it as `DNS_PAL_EXCEPTION` it will be not affected and defining as `DNS_PAL_ACTIVE` it will be, it's used to fix Ui's like text boxes.
 
 ## **Unaffected sprites**
 
