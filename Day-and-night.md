@@ -6,7 +6,7 @@ the system was written to be configurable and adaptable to its various needs. In
 
 ## **Lit up windows**
 
-Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated, also `sLightingColours` controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
+Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated if `LIT_UP_WINDOWS` was defined as `TRUE`, also `sLightingColours` controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
 
 > `u8 paletteNum;` The number of the palette to be iluminated (0-15)                                                                                                                    
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
