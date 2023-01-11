@@ -6,14 +6,23 @@ the system was written to be configurable and adaptable to its various needs. In
 
 ## **Lit up windows**
 
-Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated, also `sLightingColours` Controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
+Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated, also `sLightingColours` controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
 
 > `u8 paletteNum;` The number of the palette to be iluminated (0-15)                                                                                                                    
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
 > `u16 lightColour;` The color that is used when iluminated (RGB)                                                                                                                                                                                                                                
 
+## **Unaffected maps**
+
+`sDNSMapExceptions` has defined all maps that are not affected by the Dns, like indoors. Change this if you want.
+
+## **Unaffected palettes**
+
+The palettes that are affected or not by the system is divided in two parts, while in the Overworld(`sOWPalExceptions`) and in Battle(`sCombatPalExceptions`), palettes of the Background(0-15) and of the Sprites(16-31). Defining it as `DNS_PAL_EXCEPTION` to be not affected or `DNS_PAL_ACTIVE` to be, it's used to fix Ui's like text boxes.
+
 You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` to check directly if it's currently day or night, it returns `TRUE` if it's night or `FALSE` if not.
 
-# **Rtc based events**
+## **Unaffected sprites**
 
-I edited the Rtc code to allows it to execute some functions you want based on various periods changes, specifically based on per month, per day, per hour and per minutes. To add any function based on it go to _src/rtc_events.c_ and just add a call to you function in `DoPerMonthBasedEvents`, `DoPerDayBasedEvents`, `DoPerHourBasedEvents` or `DoPerMinuteBasedEvents` respectivelly.
+
+
