@@ -12,7 +12,7 @@ Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminate
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
 > `u16 lightColour;` The color that is used when iluminated (RGB)                                                                                                                                                                                                                                
 
-## **Dns Exceptions**
+## **Dns exceptions**
 
 ### **Unaffected maps**
 
@@ -24,5 +24,4 @@ The palettes that are affected or not by the system is divided in two parts, whi
 
 ### **Unaffected sprites**
 
-
-
+## **Color filtering**
