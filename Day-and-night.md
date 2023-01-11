@@ -2,18 +2,15 @@ The Dns(Day and night) system was one of the most ancient feature of GF, introdu
 
 # **Configuration**
 
-the system was written to be configurable and adaptable to its various needs. In _include/dns.h_ you can change `USE_DNS_IN_BATTLE` and `LIT_UP_WINDOWS` to `TRUE` or `FALSE` so the system can affects or not the battle, and can or not lit up the windows of the houses respectivelly.
+the system was written to be configurable and adaptable to its various needs. In _include/dns.h_ you can change `USE_DNS_IN_BATTLE` and `LIT_UP_WINDOWS` to `TRUE` or `FALSE` so the system can affects or not the battle, and can or not lit up the windows of the houses respectivelly. Go to _src/dns.c_ and you will be able to edit some things of the system bellow.
 
 ## **Lit up windows**
 
-> `u16 year;` The current year of your dispositive                                                                                                                    
-> `u8 bytefill;` Unused, but it's still here to have no risk of bug with the system                                                                                                   
-> `u8 month;` The current month of your dispositive                                                                                                                  
-> `u8 day;` The current day of your dispositive                                                                                                                           
-> `u8 bytefill2;` Unused, but it's still here to have no risk of bug with the system                                                                                                     
-> `u8 hour;` The current hour of your dispositive                                                                                                                        
-> `u8 minute;` The current minute of your dispositive                                                                                                               
-> `u8 second;` The current seconds of your dispositive                                                                                                                  
+Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated, also `sLightingColours` Controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
+
+> `u8 paletteNum;` The number of the palette to be iluminated (0-15)                                                                                                                    
+> `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
+> `u16 lightColour;` The color that is used when iluminated (RGB)                                                                                                                                                                                                                                
 
 You can use the variable `gRtcLocation` to check all of the struct fields, alternatively you can use the function `GetDNSTimeLapseIsNight` to check directly if it's currently day or night, it returns `TRUE` if it's night or `FALSE` if not.
 
