@@ -26,4 +26,4 @@ The palettes that are affected or not by the system is divided in two parts, whi
 
 ## **Color filtering**
 
-# **Day and night encounters**
+# **encounters**
