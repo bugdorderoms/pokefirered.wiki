@@ -36,6 +36,6 @@ The palettes that are affected or not by the system is divided in two parts, whi
 
 ### **Unaffected sprites**
 
-Some sprite palettes are handled to be not affected by the system based on it's tag, because the dynamic palettes system the sprite palettes can be loaded in different slots each time, so you can fix it to be not affect adding it's tag to `sPaletteTagExceptions`. This table is valid for battle and overworld, but because battle sprites are not affected at all you don't need to fix anything here.
+Some sprite palettes are handled to be not affected by the system based on it's tag, because the dynamic palettes system the sprite palettes can be loaded in different slots each time, so you can fix it to be not affect adding it's tag to `sPaletteTagExceptions`. This table is valid for battle and overworld, but because battle sprites are not affected at all you don't need to fix anything(but it's still here in case of changes in it).
 
 # **Encounters**
