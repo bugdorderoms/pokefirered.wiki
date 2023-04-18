@@ -12,7 +12,17 @@ Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminate
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
 > `u16 lightColour;` The color that is used when iluminated (RGB)                                                                                                                                                                                                                                
 
+So the first entry of the table will illuminate the color 1 of the palette 0 with the RGB color (30, 30, 5).
+
+> `.paletteNum = 0,`
+> `.colourNum = 1,`
+> `.lightColour = RGB2(30, 30, 5),`
+
 ## **Color filtering**
+
+The color filtering substracts proportionaly from the original color a filter color to create an smooth transition effect, the filtering colors for each time period can be edited to match your needs.
+
+`sMidnightFilters`, `sDawnFilters`, `sDayFilter`, `sSunsetFilters`, `sNightfallFilters` and `sNightFilter` are filter colors table of each time periods.
 
 ## **Dns exceptions**
 
