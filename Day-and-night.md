@@ -14,9 +14,9 @@ Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminate
 
 So the first entry of the table will illuminate the color 1 of the palette 0 with the RGB color (30, 30, 5).
 
-> `.paletteNum = 0,`
-> `.colourNum = 1,`
-> `.lightColour = RGB2(30, 30, 5),`
+> `.paletteNum = 0,`                                                                                                                                                                 
+> `.colourNum = 1,`                                                                                                                                         
+> `.lightColour = RGB2(30, 30, 5),`                                                                                                                         
 
 ## **Color filtering**
 
