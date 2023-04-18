@@ -20,7 +20,7 @@ So the first entry of the table will illuminate the color 1 of the palette 0 wit
 
 ## **Color filtering**
 
-The color filtering substracts proportionaly from the original color a filter color to create an smooth transition effect, the filtering colors for each time period can be edited to match your needs.
+The color filtering substracts proportionaly from the original color a filter color to create an smooth transition effect, the filtering colors for each time period can be edited to match your needs. This filters are applied the same way in overworld and battle(if `USE_DNS_IN_BATTLE` is defined).
 
 `sMidnightFilters`, `sDawnFilters`, `sDayFilter`, `sSunsetFilters`, `sNightfallFilters` and `sNightFilter` are filter colors table of each time periods.
 
@@ -35,5 +35,7 @@ The color filtering substracts proportionaly from the original color a filter co
 The palettes that are affected or not by the system is divided in two parts, while in the Overworld(`sOWPalExceptions`) and in Battle(`sCombatPalExceptions`), palettes of the Background(0-15) and of the Sprites(16-31). Defining it as `DNS_PAL_EXCEPTION` it will be not affected and defining as `DNS_PAL_ACTIVE` it will be, it's used to fix Ui's like text boxes.
 
 ### **Unaffected sprites**
+
+Some sprite palettes are handled to be not affected by the system based on it's tag, because the dynamic palettes system the sprite palettes can be loaded in different slots each time, so you can fix it to be not affect adding it's tag to `sPaletteTagExceptions`. This table is valid for battle and overworld, but because battle sprites are not affected at all you don't need to fix anything here.
 
 # **Encounters**
