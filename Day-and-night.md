@@ -1,12 +1,12 @@
-The Dns(Day and night) system was one of the most ancient feature of GF, introduced in the Gen2 games and all subsequent games of the saga. except for the Gen3 games that don't use this system even Pokémon emerald having a native Rtc(Real time clock), but for Pokémon fire red it's worse since they don't have a native Rtc because to be similar to the Gen1 of games. The Dns of this repo is a port of [**Samu/Xhyzi**'s Dns](https://github.com/Xhyzi/pokeemerald/tree/day-and-night) for the Pokémon emerald decomps, using the [Rtc](https://github.com/bugdorderoms/pokefirered/wiki/Real-time-clock) of this repo.
+The Day/Night (Dns) system was one of the earliest features introduced by GF in Gen2 games and all subsequent games of the saga, except for the Gen3 games that don't use this system even though Pokémon Emerald has a native Real Time Clock (Rtc), but for Pokémon FireRed it's worse since they don't have a native Rtc to be similar to the Gen1 games. The Dns of this repo is a port of [**Samu/Xhyzi**](https://github.com/Xhyzi/pokeemerald/tree/day-and-night)'s Dns for the Pokémon Emerald decomps, using the [Rtc](https://github.com/bugdorderoms/pokefirered/wiki/Real-time-clock) of this repo.
 
 # **Configuration**
 
-the system was written to be configurable and adaptable to its various needs. In _include/dns.h_ you can change `USE_DNS_IN_BATTLE` and `LIT_UP_WINDOWS` to `TRUE` or `FALSE` so the system can affects or not the battle, and can or not lit up the windows of the houses respectivelly. Go to _src/dns.c_ and you will be able to edit some things of the system bellow.
+The system was designed to be configurable and adaptable to its various needs. In the _inserts.h_ file, you can change `USE_DNS_IN_BATTLE` and `LIT_UP_WINDOWS` to `TRUE` or `FALSE` to determine whether the system affects the battle and whether it lights up the windows of the houses, respectively. Go to _src/dns.c_ to make further edits to the system.
 
-## **Lit up windows**
+## **Light up windows**
 
-Definig `LIT_UP_TIME` you can change the hours that the colors will be iluminated if `LIT_UP_WINDOWS` was defined as `TRUE`, also `sLightingColours` controls all colors that will be iluminated at night and for what color it do. Each entry of the table uses the struct `struct lightingColour`.
+By defining `LIT_UP_TIME`, you can change the hours during which the colors will be illuminated if `LIT_UP_WINDOWS` is defined as `TRUE`. Additionally, `sLightingColours` controls all the colors that will be illuminated at night and specifies the respective color. Each entry in the table utilizes the `lightingColour` structure.
 
 > `u8 paletteNum;` The number of the palette to be iluminated (0-15)                                                                                                                    
 > `u8 colourNum;` The color slot of the palette that will be ilumitaded (0-15)                                                                                                   
